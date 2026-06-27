@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.Container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.Container .image {
+  padding: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.Container h3 {
+  font-weight: 300px;
+  margin-bottom: 25px;
+  color: #3498db;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 8px;
+  color: rgb(35, 171, 225);
+  font-size: 15px;
+  font-weight: 500;
+}
+input[type="text"] {
+  padding: 12px;
+  margin-bottom: 20px;
+  width: 100%;
+  font-size: 16px;
+  border: 2px solid #3498db;
+  border-radius: 5px;
+}
+button {
+  padding: 15px 20px;
+  font-size: 18px;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.genqr {
+  background-color: blue;
+}
+
+.genqr:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
+.downloadqr {
+  background-color: rgb(30, 233, 30);
+  margin-left: 10px;
+}
+.downloadqr:hover {
+  background-color: lch(47.96% 61.69 138.2);
+}
+
+.footer {
+  margin-top: 25px;
+  color: #3498db;
+  margin-left: 300px;
+}
